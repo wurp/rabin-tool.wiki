@@ -23,7 +23,8 @@ To see all the options:
 ./rabin
 
 
-Based on the Sliding Window Based Rabin Fingerprint Computation Library.  Here are the docs for that library.
+
+The rabin tool is based on the Sliding Window Based Rabin Fingerprint Computation Library.  Here are the docs for that library.
 (Note that the following are *NOT* the docs for this command line tool!)
 
 o Function
