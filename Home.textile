@@ -1,4 +1,16 @@
-To build & play with rabin-tool:
+<h3>Overview</h3>
+The rabin tool is a command line program (rabin) that will let you play with rabin fingerprints, breaking files up into rabin chunks, compressing files that have redundancy in their content.
+
+Let's say you want to:
+* build binary diff utilities
+* store multiple versions of a set of files with minimal space used
+* get a little better compression than gzip alone
+* check files to see if they have a virus signature embedded in them
+* ...
+
+The rabin tool can let you do all of those things the unix way, by wrapping rabin in a script that coordinates.
+
+<h3>To build & play with rabin-tool</h3>
 
 "Download the source":http://github.com/wurp/rabin-tool/archives/master
 
@@ -9,7 +21,10 @@ cd src
 ./mkrabin.sh
 ```
 
-That should build the rabin executable.  The rabin executable can be used in several modes: it can compress files that have redundancy (rabin + gzip typically compresses about 15% smaller than gzip alone).  It can decompress the rabin compressed files.  Here's an example of using rabin to compress/extract:
+That should build the rabin executable.
+
+<h3>What the tool is good for</h3>
+The rabin executable can be used in several modes: it can compress files that have redundancy (rabin + gzip typically compresses about 15% smaller than gzip alone).  It can decompress the rabin compressed files.  Here's an example of using rabin to compress/extract:
 ```bash
 ./rabin -c "some file" > "some file.rabin"
 ls -l "some file"*
@@ -23,7 +38,7 @@ To see all the options:
 ./rabin
 
 
-
+<h3>Credits</h3>
 The rabin tool is based on the Sliding Window Based Rabin Fingerprint Computation Library.  Here are the docs for that library.
 (Note that the following are *NOT* the docs for this command line tool!)
 
