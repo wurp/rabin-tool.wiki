@@ -1,5 +1,7 @@
 To build & play with rabin-tool:
-Download source: [[http://github.com/wurp/rabin-tool/archives/master]]
+
+"Download the source":http://github.com/wurp/rabin-tool/archives/master
+
 Unarchive the source, and open a shell in the root directory.  Then:
 ```bash
 make
