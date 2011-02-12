@@ -32,7 +32,7 @@ ls -l "some file"*
 diff "some file" "some file.after rabin"
 ```
 
-The tool can also break down a number of files into chunks and store all the chunks in one central repository, producing a manifest of the chunks.  Right now, the rabin tool itself does not know how to reassemble those chunks, but it is a simple task.  I use a perl script to do it.  After breaking files down into chunks this way, you can (for example) sort the chunk list of two files and compare them to see approximately how much overlap there is in content between the two files.
+The tool can also break down a number of files into chunks and store all the chunks in one central repository, producing a manifest of the chunks.  It can reassemble those chunks to reproduce any of the original files.  After breaking files down into chunks this way, you can (for example) sort the chunk list of two files and compare them to see approximately how much overlap there is in content between the two files.
 
 To see all the [[Rabin options]]:
 ./rabin -?
