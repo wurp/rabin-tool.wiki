@@ -69,3 +69,6 @@ o History
     Hyang-Ah Kim
   - 2005.12.2 version 1.0a
     Added an example file which was missing in the initial distribution
+
+<h3>Developer todo list</h3>
+See [[TODO]] for the list of changes we mean to make to the rabin tool, but haven't gotten around to yet.
