@@ -9,7 +9,7 @@ cd src
 ./mkrabin.sh
 ```
 
-That should build the rabin executable.  The rabin executable can be used in several modes: it can compress files that have redundancy (rabin + gzip typically compresses about 15% smaller than gzip alone).  It can decompress those files.  Here's an example of using rabin to compress/extract:
+That should build the rabin executable.  The rabin executable can be used in several modes: it can compress files that have redundancy (rabin + gzip typically compresses about 15% smaller than gzip alone).  It can decompress the rabin compressed files.  Here's an example of using rabin to compress/extract:
 ```bash
 ./rabin -c "some file" > "some file.rabin"
 ls -l "some file"*
