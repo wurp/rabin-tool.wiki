@@ -7,11 +7,17 @@ Unarchive the source, and open a shell in the root directory.  Then:
 make
 cd src
 ./mkrabin.sh
+```
+
+That should build the rabin executable.  The rabin executable can be used in several modes: it can compress files that have redundancy (rabin + gzip typically compresses about 15% smaller than gzip alone).  It can decompress those files.  Here's an example of using rabin to compress/extract:
+```bash
 ./rabin -c "some file" > "some file.rabin"
 ls -l "some file"*
-./rabin -x -o "some file2" "some file.rabin"
-diff "some file" "some file2"
+./rabin -x -o "some file.after rabin" "some file.rabin"
+diff "some file" "some file.after rabin"
 ```
+
+The tool can also break down a number of files into chunks and store all the chunks in one central repository, producing a manifest of the chunks.  Right now, the rabin tool itself does not know how to reassemble those chunks, but it is a simple task.  I use a perl script to do it.  After breaking files down into chunks this way, you can (for example) sort the chunk list of two files and compare them to see approximately how much overlap there is in content between the two files.
 
 To see all the options:
 ./rabin
