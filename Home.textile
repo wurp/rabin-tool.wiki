@@ -8,7 +8,7 @@ Let's say you want to:
 * check files to see if they have a virus signature embedded in them
 * ...
 
-The rabin tool can let you do all of those things the unix way, by wrapping rabin in a script that coordinates.
+The rabin tool can let you do all of those things the unix way, by writing a script that coordinate rabin commands along with other commands like grep, cat, etc.
 
 <h3>To build & play with rabin-tool</h3>
 
