@@ -1,5 +1,7 @@
 To build & play with rabin-tool:
-Download source: http://github.com/wurp/rabin-tool/archives/master
+Download source: [[http://github.com/wurp/rabin-tool/archives/master]]
+Unarchive the source, and open a shell in the root directory.  Then:
+```bash
 make
 cd src
 ./mkrabin.sh
@@ -7,12 +9,14 @@ cd src
 ls -l "some file"*
 ./rabin -x -o "some file2" "some file.rabin"
 diff "some file" "some file2"
+```
 
 To see all the options:
 ./rabin
 
 
-Based on the Sliding Window Based Rabin Fingerprint Computation Library:
+Based on the Sliding Window Based Rabin Fingerprint Computation Library.  Here are the docs for that library.
+(Note that the following are *NOT* the docs for this command line tool!)
 
 o Function
   Given a stream of input, compute the rabin-fingerprint of a N-byte-long
